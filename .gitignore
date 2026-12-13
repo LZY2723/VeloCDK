@@ -1,0 +1,26 @@
+# Build output / tooling
+*.class
+/build/
+/target/
+/out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local server test environments
+/testserver/
+/logs/
+*.log
+
+# Keep the distributed jar tracked
+!VeloCDK-*.jar
